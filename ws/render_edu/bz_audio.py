@@ -4,11 +4,11 @@
 import json, subprocess, re, sys, numpy as np, soundfile as sf, glob
 V = sys.argv[1] if len(sys.argv) > 1 else 'bz'
 SR = 44100; m = json.load(open(f'{V}_meta.json')); D = m['total'] + 1.0
-src = glob.glob('/mnt/user-data/attachments/*/7b5bef81-Entropy_-_Original.mp3')[0]
+src = (glob.glob('/mnt/user-data/uploads/*Entropy_-_Original.mp3') + glob.glob('/mnt/user-data/attachments/*/*Entropy_-_Original.mp3'))[0]
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-ar', str(SR), '-ac', '2', '/tmp/bzm_entropy.wav'], check=True)
 en, _ = sf.read('/tmp/bzm_entropy.wav', dtype='float32'); eph, BAR, XF = 1.175, 1.6, 0.15
 N = int(D * SR)
-seq = list(range(13, 32)) + list(range(34, 66)) + list(range(70, 102)) + list(range(34, 66)) + list(range(70, 102)) + list(range(34, 51))
+seq = list(range(13, 32)) + list(range(34, 66)) + list(range(70, 102)) + list(range(34, 66)) + list(range(70, 102)) + list(range(34, 66)) + list(range(70, 102))
 nb = int(np.ceil(D / BAR)); assert len(seq) >= nb, (len(seq), nb); seq = seq[:nb]
 def take(a, n):
     a = int(round(a * SR)); n = int(round(n * SR)); out = np.zeros((n, 2), np.float32); s = en[max(0, a):max(0, a) + n]; out[:len(s)] = s; return out

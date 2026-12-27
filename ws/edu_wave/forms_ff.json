@@ -1,0 +1,15 @@
+{
+ "title": "\\varepsilon_F\\ ,\\ p_F\\ ,\\ \\text{费米子}",
+ "fd": "f(\\varepsilon)=\\gd{\\dfrac{1}{e^{\\beta(\\varepsilon-\\mu)}+1}}",
+ "xi1": "\\Xi_{\\text{轨道}}=1+e^{-\\beta(\\varepsilon-\\mu)}",
+ "fx": "f=\\dfrac{e^{-\\beta(\\varepsilon-\\mu)}}{1+e^{-\\beta(\\varepsilon-\\mu)}}=\\dfrac{1}{e^{\\beta(\\varepsilon-\\mu)}+1}",
+ "psi": "\\psi(1,2)=\\varphi_a(1)\\varphi_b(2)-\\varphi_b(1)\\varphi_a(2)",
+ "psi0": "a=b\\ \\Rightarrow\\ \\psi\\equiv 0",
+ "cl": "C=\\dfrac32\\,Nk_B",
+ "cf": "C\\approx\\dfrac{\\pi^2}{2}\\,Nk_B\\,\\dfrac{T}{T_F}",
+ "pF": "p_F=\\hbar\\,(3\\pi^2 n)^{1/3}\\,,\\quad \\varepsilon_F=\\dfrac{p_F^2}{2m}",
+ "be": "n(\\varepsilon)=\\dfrac{1}{e^{\\beta(\\varepsilon-\\mu)}-1}",
+ "nern": "T\\to 0:\\ C\\to 0",
+ "ratio": "\\dfrac{C_{\\text{电子}}}{C_{\\text{经典}}}=\\dfrac{\\pi^2}{3}\\dfrac{T}{T_F}",
+ "fx0": "f(\\varepsilon)\\ \\xrightarrow{T\\to0}\\ \\begin{cases}1&\\varepsilon<\\varepsilon_F\\\\0&\\varepsilon>\\varepsilon_F\\end{cases}"
+}
